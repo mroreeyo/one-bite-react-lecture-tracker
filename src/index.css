@@ -1,0 +1,59 @@
+:root {
+  /* Primary Colors - Inflearn Green */
+  --primary-color: #00C471;
+  --primary-dark: #00A85E;
+  --primary-light: #1CD486;
+  
+  /* Success/Progress Colors */
+  --success-color: #00C471;
+  --warning-color: #FFA726;
+  --danger-color: #EF5350;
+  
+  /* Neutral Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f7fa;
+  --bg-tertiary: #e8edf3;
+  --text-primary: #1d2939;
+  --text-secondary: #667085;
+  --border-color: #d0d5dd;
+  
+  /* Accent Colors */
+  --accent-gold: #ffb800;
+  --accent-purple: #7c3aed;
+  --accent-orange: #ff6b35;
+
+  /* Typography */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  
+  color: var(--text-primary);
+  background-color: var(--bg-secondary);
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}

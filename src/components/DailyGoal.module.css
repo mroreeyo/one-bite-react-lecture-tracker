@@ -1,0 +1,131 @@
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.titleSection {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #333;
+}
+
+.goalSelect {
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #e9ecef;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #00c471;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.goalSelect:hover {
+  border-color: #00c471;
+}
+
+.goalSelect:focus {
+  outline: none;
+  border-color: #00c471;
+}
+
+.progress {
+  margin-bottom: 1rem;
+}
+
+.progressInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.count {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.percentage {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #00c471;
+}
+
+.progressBar {
+  height: 12px;
+  background: #e9ecef;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #00c471 0%, #1cd486 100%);
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+.progressFill.goalMet {
+  background: linear-gradient(90deg, #5cb85c 0%, #4caf50 100%);
+}
+
+.goalMetMessage {
+  padding: 0.75rem;
+  background: #d4edda;
+  color: #155724;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+  animation: celebrationPulse 1s ease;
+}
+
+@keyframes celebrationPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.remainingMessage {
+  padding: 0.75rem;
+  background: #fff3cd;
+  color: #856404;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+}
+
+@media (max-width: 767px) {
+  .header {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+
+  .titleSection {
+    justify-content: center;
+  }
+}

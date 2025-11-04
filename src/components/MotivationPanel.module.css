@@ -1,0 +1,105 @@
+.panel {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.streak,
+.stamps,
+.quote {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.streak {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.streakIcon {
+  font-size: 3rem;
+}
+
+.streakContent {
+  flex: 1;
+}
+
+.streakCount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #00c471;
+  margin-bottom: 0.25rem;
+}
+
+.streakMessage {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.stampsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.stampCount {
+  color: #00c471;
+}
+
+.stampGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.stamp {
+  font-size: 1.5rem;
+  animation: stampPop 0.3s ease;
+}
+
+@keyframes stampPop {
+  0% {
+    transform: scale(0) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.2) rotate(10deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+.quote {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, #00c471 0%, #00a85e 100%);
+  color: white;
+}
+
+.quoteIcon {
+  font-size: 2rem;
+}
+
+.quoteText {
+  flex: 1;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+@media (max-width: 767px) {
+  .panel {
+    grid-template-columns: 1fr;
+  }
+}

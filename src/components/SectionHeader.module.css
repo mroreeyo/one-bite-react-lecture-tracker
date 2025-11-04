@@ -1,0 +1,111 @@
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background: white;
+  border: none;
+  border-bottom: 2px solid #e9ecef;
+  cursor: pointer;
+  transition: background 0.2s;
+  text-align: left;
+}
+
+.header:hover {
+  background: #f8f9fa;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.count {
+  font-weight: 500;
+}
+
+.separator {
+  color: #ccc;
+}
+
+.duration {
+  font-family: 'Consolas', 'Monaco', monospace;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.progressCircle {
+  position: relative;
+  width: 40px;
+  height: 40px;
+}
+
+.progressText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #00c471;
+}
+
+.arrow {
+  font-size: 0.75rem;
+  color: #999;
+  transition: transform 0.3s;
+}
+
+.arrow.expanded {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 767px) {
+  .header {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .separator {
+    display: none;
+  }
+
+  .progressCircle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .progressCircle svg {
+    width: 36px;
+    height: 36px;
+  }
+}

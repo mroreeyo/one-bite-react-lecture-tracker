@@ -1,0 +1,108 @@
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 196, 113, 0.15);
+  border: 2px solid #00c471;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #333;
+}
+
+.content {
+  margin-bottom: 1rem;
+}
+
+.sectionName {
+  font-size: 0.875rem;
+  color: #00c471;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.lectureInfo {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.lectureNumber {
+  font-weight: 700;
+  color: #00c471;
+  font-size: 1rem;
+}
+
+.lectureTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #333;
+  flex: 1;
+}
+
+.duration {
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.startButton {
+  width: 100%;
+  padding: 0.875rem;
+  background: linear-gradient(135deg, #00c471 0%, #00a85e 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.startButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 196, 113, 0.4);
+}
+
+.startButton:active {
+  transform: translateY(0);
+}
+
+.completed {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.completed .icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.completed h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.completed p {
+  margin: 0;
+  color: #666;
+}
+
+@media (max-width: 767px) {
+  .lectureTitle {
+    font-size: 1rem;
+  }
+}

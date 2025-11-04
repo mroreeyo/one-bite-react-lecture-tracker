@@ -1,0 +1,308 @@
+.tracker {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.progressSection {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1rem;
+}
+
+.recommendedSection {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.recommendedHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.recommendedHeader h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #333;
+}
+
+.dateInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.startDate {
+  font-size: 0.875rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.setDateButton,
+.resetDateButton {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.setDateButton {
+  background: #00c471;
+  color: white;
+}
+
+.setDateButton:hover {
+  background: #00a85e;
+}
+
+.resetDateButton {
+  background: #e9ecef;
+  color: #666;
+}
+
+.resetDateButton:hover {
+  background: #dee2e6;
+}
+
+.datePicker {
+  margin-top: 1rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px solid #00c471;
+}
+
+.datePickerContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dateLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.dateInput {
+  padding: 0.75rem;
+  border: 2px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.dateInput:focus {
+  outline: none;
+  border-color: #00c471;
+}
+
+.datePickerButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.todayButton,
+.cancelButton {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.todayButton {
+  background: #00c471;
+  color: white;
+}
+
+.todayButton:hover {
+  background: #00a85e;
+}
+
+.cancelButton {
+  background: #e9ecef;
+  color: #666;
+}
+
+.cancelButton:hover {
+  background: #dee2e6;
+}
+
+.scheduleInfo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.scheduleItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.scheduleLabel {
+  font-size: 0.75rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.scheduleValue {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #00c471;
+}
+
+.recommendationBox {
+  margin-bottom: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #00c47115 0%, #00a85e15 100%);
+  border: 2px solid #00c471;
+  border-radius: 12px;
+}
+
+.recommendationHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.recommendationIcon {
+  font-size: 1.5rem;
+}
+
+.recommendationTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.recommendationContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.lectureCount {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.currentCount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #00c471;
+}
+
+.separator {
+  font-size: 1.5rem;
+  color: #999;
+}
+
+.targetCount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f0ad4e;
+}
+
+.totalCount {
+  font-size: 1rem;
+  color: #666;
+  margin-left: 0.25rem;
+}
+
+.recommendationText {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.5;
+}
+
+.statusMessage {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.statusMessage.success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.statusMessage.warning {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.statusMessage.info {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+@media (max-width: 767px) {
+  .tracker {
+    padding: 1rem;
+  }
+
+  .recommendedHeader {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+
+  .recommendedHeader h3 {
+    text-align: center;
+  }
+
+  .dateInfo {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .datePickerButtons {
+    flex-direction: column;
+  }
+
+  .scheduleInfo {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .lectureCount {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .currentCount,
+  .targetCount {
+    font-size: 1.75rem;
+  }
+
+  .separator {
+    font-size: 1.25rem;
+  }
+}

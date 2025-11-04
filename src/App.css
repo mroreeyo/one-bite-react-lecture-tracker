@@ -1,0 +1,19 @@
+.app {
+  min-height: 100vh;
+  background: var(--bg-secondary);
+}
+
+.action-cards {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 767px) {
+  .action-cards {
+    grid-template-columns: 1fr;
+  }
+}
